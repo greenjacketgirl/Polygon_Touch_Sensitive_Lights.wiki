@@ -7,4 +7,4 @@ Welcome to the Polygon_Touch_Sensitive_Lights wiki!
 * [Software](https://github.com/greenjacketgirl/Polygon_Touch_Sensitive_Lights/wiki/4.-Software): Description of the libraries and code required to be installed and written in the Arduino IDE to flash the Arduino Nano with.
 * [Results](https://github.com/greenjacketgirl/Polygon_Touch_Sensitive_Lights/wiki/5.-Results): Quantitative and Qualitative data describing the successes of this project and possible future work.  
 
-Thanks for taking the time to look at our project! Feel free to reach out if you have any questions. Cheers to your next project!
+Thanks for taking the time to look at my project! Feel free to reach out if you have any questions. Cheers to your next project!
